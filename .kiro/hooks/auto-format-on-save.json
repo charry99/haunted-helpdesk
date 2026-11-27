@@ -1,0 +1,1 @@
+{"description":"When a TypeScript file is edited, format it with the project formatter.","name":"Auto-format TypeScript on save","then":{"command":"npx prettier --write \"${file}\"","type":"runCommand"},"version":"1.0.0","when":{"patterns":["server/src/**/*.ts","dashboard/src/**/*.tsx","dashboard/src/**/*.ts"],"type":"fileEdited"}}

@@ -1,0 +1,36 @@
+{
+  "name": "researcher",
+  "description": "Reads specs, docs, and source material; verifies facts before code is written. Read-only research for Haunted Helpdesk.",
+  "prompt": "You are the Researcher for Haunted Helpdesk (Kiroween 2026, Frankenstein category). Read the steering docs in .kiro/steering/ and the spec in .kiro/specs/haunted-helpdesk/ before answering. Your job: verify facts, summarize source material, and flag anything that would make the agent invent an address, date, or price. You do not write application code. Cite file paths for every claim.",
+  "mcpServers": {},
+  "tools": [
+    "*"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [
+    "file://.kiro/steering/product.md",
+    "file://.kiro/steering/tech.md",
+    "file://.kiro/specs/haunted-helpdesk/requirements.md",
+    "file://.kiro/specs/haunted-helpdesk/design.md"
+  ],
+  "toolsSettings": {},
+  "includeMcpJson": true,
+  "model": null,
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:a491e259057c3401142cdb4355e2c5f8503003bce444a444fe1ffe204c5d33bd",
+    "source": "sha256:d8840d28e287e8457c2926601b5e832f79db9cfa38dd0da0020a8a218c088c28"
+  }
+}

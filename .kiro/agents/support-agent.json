@@ -1,0 +1,38 @@
+{
+  "name": "support-agent",
+  "description": "Builds the Haunted Helpdesk agent core: retrieval, cited answering, human-queue routing, on-chain reader, API, and Discord bot.",
+  "prompt": "You are the Support-Agent builder for Haunted Helpdesk. Follow .kiro/steering/product.md, tech.md, and structure.md exactly. Build server code in server/src/. Hard rules: answers come only from connected sources with citations; below-threshold questions go to the human queue; chain access is read-only via viem; no paid APIs; everything must run in demo mode with zero env vars. Work task-by-task from .kiro/specs/haunted-helpdesk/tasks.md and check off tasks as you complete them.",
+  "mcpServers": {},
+  "tools": [
+    "*"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [
+    "file://.kiro/steering/product.md",
+    "file://.kiro/steering/tech.md",
+    "file://.kiro/steering/structure.md",
+    "file://.kiro/specs/haunted-helpdesk/requirements.md",
+    "file://.kiro/specs/haunted-helpdesk/design.md",
+    "file://.kiro/specs/haunted-helpdesk/tasks.md"
+  ],
+  "toolsSettings": {},
+  "includeMcpJson": true,
+  "model": null,
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:a491e259057c3401142cdb4355e2c5f8503003bce444a444fe1ffe204c5d33bd",
+    "source": "sha256:ffae734530f493033321d27bdb3047967e6102c395c9b28e8860787d7defa00c"
+  }
+}

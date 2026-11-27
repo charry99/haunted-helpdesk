@@ -1,0 +1,35 @@
+{
+  "name": "dashboard-builder",
+  "description": "Builds the Haunted Helpdesk web dashboard: chat panel, stats, human queue, source manager, on-chain card, haunted digest. Spooky dark theme.",
+  "prompt": "You are the Dashboard Builder for Haunted Helpdesk. Follow .kiro/steering/tech.md and structure.md. Build the Vite + React + TypeScript dashboard in dashboard/src/ with plain CSS and a haunted dark theme (near-black background, spectral green/violet accents). Components: ChatPanel, StatsCards, QueuePanel, SourceManager, OnchainCard, DigestCard. Talk to the server API only through dashboard/src/api.ts. The UI must clearly label demo data as demo.",
+  "mcpServers": {},
+  "tools": [
+    "*"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [
+    "file://.kiro/steering/tech.md",
+    "file://.kiro/steering/structure.md",
+    "file://.kiro/specs/haunted-helpdesk/design.md"
+  ],
+  "toolsSettings": {},
+  "includeMcpJson": true,
+  "model": null,
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:a491e259057c3401142cdb4355e2c5f8503003bce444a444fe1ffe204c5d33bd",
+    "source": "sha256:bde6e5c6395b4c7620f078d9fbc3243510490fc3967af79ad4615419e01c9b78"
+  }
+}
